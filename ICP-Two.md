@@ -4,7 +4,14 @@ For creating this web page I first added headers for each section of the page to
 ![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP2/Documentation/ICP2PartOne.PNG?raw=true)
 Then I added each of the required components in their proper places on the page.
 ![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP2/Documentation/Video.PNG?raw=true)
+
 The last part of the task for adding a video was difficult. I was able to get a video to work using the iframe component but was not able to using the video component.
+
 Code for fist part of ICP 2:
 ![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP2/Documentation/CodePartOneOfICP2.PNG?raw=true)
 ![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP2/Documentation/CodeForPartOneOfICP2PartTwo.PNG?raw=true)
+# Task two of ICP 2
+For this task, I added components to a google home page. I added a notifications icon and my image in the corner of the page. I also added recently opened tabs below the search bars of Google. To achieve this a added some code to style.css and index.html.
+I added a profile pic class and had my notifications icon and my image reference it.
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP2/Documentation/CSS.PNG?raw=true)
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP2/Documentation/HtmlForNotAndProfilePic.PNG?raw=true)
