@@ -28,3 +28,15 @@ To add images below the search bar I added more code to the CSS and HTML file. I
 
 The output of code changes:
 ![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP2/Documentation/ICP2PartTwo.PNG?raw=true)
+
+# Task Three of ICP
+For this task, I had to add a three-by-three-color grid using HTML and CSS. I added this color grid to the bottom of my first index.html file.
+CSS and HTML code:
+
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP2/Documentation/CubeCSS.PNG?raw=true)
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP2/Documentation/HtmlForPartThree.PNG?raw=true)
+
+output:
+
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP2/Documentation/ICP2PartThree.PNG?raw=true)
+
