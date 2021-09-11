@@ -57,3 +57,5 @@ Larger Web Page
 ![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP3/Documention/ImagesForRWP/SmallerPage.PNG?raw=true)
 
 Smaller Web Page
+# Important Aside
+I on purpose did not specify any breakpoints for my columns because I wanted them to remain the same layout on all screens even extra small.
