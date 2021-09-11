@@ -20,10 +20,10 @@ In creating this CSS, I learned and utilized the active class attribute to give 
 
 ### JavaScript:
 
-###On click events:
+### On click events:
 ![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP3/Documention/ImagesForRockPaperScissors/JSOnClickEvents.PNG?raw=true)
 
-###Game logic:
+### Game logic:
 ![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP3/Documention/ImagesForRockPaperScissors/JSGameLogic.PNG?raw=true)
 
 ## Output Images:
