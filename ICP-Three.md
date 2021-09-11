@@ -44,9 +44,9 @@ The process I followed to complete this task:
 ![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP3/Documention/ImagesForRWP/Style.PNG?raw=true)
 This is my style for my web page also where I changed the font for my headers
 ![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP3/Documention/ImagesForRWP/GridStart.PNG?raw=true)
-This is the start of my grid I spent a lot of time messing around with the column attributes to make everything fit on the rows properly and learned the differences in the grid class names off of bootstrap documentation.
+This is the start of my grid. I spent a lot of time messing around with the column attributes to make everything fit on the rows properly and learned the differences in the grid class names off of bootstrap documentation.
 ![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP3/Documention/ImagesForRWP/BottomOfGrid.PNG?raw=true)
-this is the bottom of my grid code I learned about how to scale the images properly using bootstrap's documentation on the class pertaining to images.
+this is the bottom of my grid code. I learned how to scale the images properly using bootstrap's documentation in the class.
 
 ## Output Images:
 
@@ -58,4 +58,4 @@ Larger Web Page
 
 Smaller Web Page
 # Important Aside
-I on purpose did not specify any breakpoints for my columns because I wanted them to remain the same layout on all screens even extra small.
+I, on purpose, did not specify any breakpoints for my columns because I wanted them to remain the same layout on all screens, even extra small.
