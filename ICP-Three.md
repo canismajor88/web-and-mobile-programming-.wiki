@@ -16,7 +16,7 @@ In this image, my buttons are created, and the on-click events are set along wit
 
 ### CSS:
 
-In creating this Css, I learned and utilized the active class attribute to give my page some much-needed extra feedback to the user.
+In creating this CSS, I learned and utilized the active class attribute to give my page some much-needed extra feedback.
 
 ### JavaScript:
 
@@ -34,3 +34,18 @@ The process I followed to complete this task:
 1. Researched and Implemented Bootstraps grid
 1. Moved all my elements into the rows and columns of the grid
 1. Made sure the images scaled properly by looking up the <img> element in the bootstrap's docs and implemented the knowledge I found there.
+1. Linked a font from google fonts and applied it to my page
+
+## Images of code:
+
+This is my style for my web page also where I changed the font for my headers
+
+This is the start of my grid I spent a lot of time messing around with the column attributes to make everything fit on the rows properly and learned the differences in the grid class names off of bootstrap documentation.
+
+this is the bottom of my grid code I learned about how to scale the images properly using bootstrap's documentation on the class pertaining to images.
+
+## Output Images:
+
+Larger Web Page
+
+Smaller Web Page
