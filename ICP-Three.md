@@ -41,15 +41,15 @@ The process I followed to complete this task:
 1. Linked a font from google fonts and applied it to my page
 
 ## Images of code:
-
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP3/Documention/ImagesForRWP/Style.PNG?raw=true)
 This is my style for my web page also where I changed the font for my headers
-
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP3/Documention/ImagesForRWP/GridStart.PNG?raw=true)
 This is the start of my grid I spent a lot of time messing around with the column attributes to make everything fit on the rows properly and learned the differences in the grid class names off of bootstrap documentation.
-
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP3/Documention/ImagesForRWP/BottomOfGrid.PNG?raw=true)
 this is the bottom of my grid code I learned about how to scale the images properly using bootstrap's documentation on the class pertaining to images.
 
 ## Output Images:
-
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP3/Documention/ImagesForRWP/FullScalePage.PNG?raw=true)
 Larger Web Page
-
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP3/Documention/ImagesForRWP/SmallerPage.PNG?raw=true)
 Smaller Web Page
