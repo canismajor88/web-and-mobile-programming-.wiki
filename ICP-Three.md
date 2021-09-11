@@ -8,4 +8,20 @@
 The process I followed in creating this game goes as follows:
 1. I linked bootstrap
 1. I Created a basic UI with three buttons for the human to choose from. Along with the appropriate CSS to style my form.
-1. I hooked the on click events in the buttons up to methods in my Javascript to change the state of the game and elements on my HTML page
+1. I hooked up the on-click events in the buttons up to methods in my Javascript to change the state of the game and elements on my HTML page.
+## Images Of Code:
+### HTML:
+
+in this image, my buttons are created and the on-click events are set along with the other form elements.
+
+### CSS
+
+In creating this Css I learned and utilized the active class attribute to give my page some much-needed extra feedback to the user.
+
+### JavaScript
+
+On click events
+
+Game logic
+
+## Output Images
