@@ -29,7 +29,7 @@ In creating this CSS, I learned and utilized the active class attribute to give 
 ## Output Images:
 ![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP3/Documention/ImagesForRockPaperScissors/GameIntialState.PNG?raw=true)
 ![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP3/Documention/ImagesForRockPaperScissors/GameHumanChose.PNG?raw=true)
-![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP2/Documentation/HtmlForNotAndProfilePic.PNG?raw=true)
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP3/Documention/ImagesForRockPaperScissors/EndGame.PNG?raw=true)
 
 # ICP Task Two (Responsive Web Page)
 The process I followed to complete this task:
