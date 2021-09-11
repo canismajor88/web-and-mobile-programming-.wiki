@@ -8,20 +8,29 @@
 The process I followed in creating this game goes as follows:
 1. I linked bootstrap
 1. I Created a basic UI with three buttons for the human to choose from. Along with the appropriate CSS to style my form.
-1. I hooked up the on-click events in the buttons up to methods in my Javascript to change the state of the game and elements on my HTML page.
+1. I hooked up the on-click events in the buttons up to my Javascript methods to change the game's state and elements on my HTML page.
 ## Images Of Code:
 ### HTML:
 
-in this image, my buttons are created and the on-click events are set along with the other form elements.
+In this image, my buttons are created, and the on-click events are set along with the other form elements.
 
-### CSS
+### CSS:
 
-In creating this Css I learned and utilized the active class attribute to give my page some much-needed extra feedback to the user.
+In creating this Css, I learned and utilized the active class attribute to give my page some much-needed extra feedback to the user.
 
-### JavaScript
+### JavaScript:
 
 On click events
 
-Game logic
+Game logic:
 
-## Output Images
+## Output Images:
+
+
+# ICP Task Two (Responsive Web Page)
+The process I followed to complete this task:
+1. Linked Bootstrap
+1. Followed the tasks instructions at the top of the index.html file and replaced the stock images with my own, and changed the rest of the page to my own custom headers and links
+1. Researched and Implemented Bootstraps grid
+1. Moved all my elements into the rows and columns of the grid
+1. Made sure the images scaled properly by looking up the <img> element in the bootstrap's docs and implemented the knowledge I found there.
