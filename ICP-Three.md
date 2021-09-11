@@ -49,7 +49,11 @@ This is the start of my grid I spent a lot of time messing around with the colum
 this is the bottom of my grid code I learned about how to scale the images properly using bootstrap's documentation on the class pertaining to images.
 
 ## Output Images:
+
 ![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP3/Documention/ImagesForRWP/FullScalePage.PNG?raw=true)
+
 Larger Web Page
+
 ![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP3/Documention/ImagesForRWP/SmallerPage.PNG?raw=true)
+
 Smaller Web Page
