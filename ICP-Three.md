@@ -11,21 +11,23 @@ The process I followed in creating this game goes as follows:
 1. I hooked up the on-click events in the buttons up to my Javascript methods to change the game's state and elements on my HTML page.
 ## Images Of Code:
 ### HTML:
-
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP3/Documention/ImagesForRockPaperScissors/HTMLRockPaperScissors.PNG?raw=true)
 In this image, my buttons are created, and the on-click events are set along with the other form elements.
 
 ### CSS:
-
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP3/Documention/ImagesForRockPaperScissors/CSSRockPaperScissors.PNG?raw=true)
 In creating this CSS, I learned and utilized the active class attribute to give my page some much-needed extra feedback.
 
 ### JavaScript:
-
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP3/Documention/ImagesForRockPaperScissors/JSOnClickEvents.PNG?raw=true)
 On click events
 
 Game logic:
-
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP3/Documention/ImagesForRockPaperScissors/JSGameLogic.PNG?raw=true)
 ## Output Images:
-
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP3/Documention/ImagesForRockPaperScissors/GameIntialState.PNG?raw=true)
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP3/Documention/ImagesForRockPaperScissors/GameHumanChose.PNG?raw=true)
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP2/Documentation/HtmlForNotAndProfilePic.PNG?raw=true)
 
 # ICP Task Two (Responsive Web Page)
 The process I followed to complete this task:
