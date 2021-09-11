@@ -19,11 +19,13 @@ In this image, my buttons are created, and the on-click events are set along wit
 In creating this CSS, I learned and utilized the active class attribute to give my page some much-needed extra feedback.
 
 ### JavaScript:
-![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP3/Documention/ImagesForRockPaperScissors/JSOnClickEvents.PNG?raw=true)
-On click events
 
-Game logic:
+###On click events:
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP3/Documention/ImagesForRockPaperScissors/JSOnClickEvents.PNG?raw=true)
+
+###Game logic:
 ![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP3/Documention/ImagesForRockPaperScissors/JSGameLogic.PNG?raw=true)
+
 ## Output Images:
 ![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP3/Documention/ImagesForRockPaperScissors/GameIntialState.PNG?raw=true)
 ![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP3/Documention/ImagesForRockPaperScissors/GameHumanChose.PNG?raw=true)
