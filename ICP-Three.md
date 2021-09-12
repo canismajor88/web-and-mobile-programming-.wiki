@@ -58,4 +58,4 @@ Larger Web Page
 
 Smaller Web Page
 # Important Aside
-I, on purpose, did not specify any breakpoints for my columns because I wanted them to remain the same layout on all screens, even extra small.
+I, on purpose, did not specify any breakpoints for my columns because I wanted them to remain the same layout on all screens, even extra small. I also used the article in the class discussion to help me with responsive design principles.
