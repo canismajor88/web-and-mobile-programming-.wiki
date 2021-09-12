@@ -1,3 +1,9 @@
+#  Important links and Info
+Name: Caleb german
+Email:cvgq6b@mail.umkc.edu
+Wiki link for ICP:https://github.com/canismajor88/web-and-mobile-programming-/wiki/ICP-Three
+Video link for ICP:https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6b41c5c6-5442-481a-89bd-ada001844178
+
 # Things I learned in this ICP
 * I learned how to connect Javascript to HTML via click events with buttons.
 * I learned about the basic syntax of Javascript and along with how data is stored in Javascript
