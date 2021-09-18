@@ -52,3 +52,11 @@ The code for finding user info( using an XMLHtppRequest to consume an endpoint i
 The code to handle a request fail and the event handling code the teacher wrote.
 
 ## Images of output:
+
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP4/Doc/TaskTwo/OutputSuccess.PNG?raw=true)
+
+found user canismajor88( hay that's me :D)
+
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP4/Doc/TaskTwo/FailToFind.PNG?raw=true)
+
+did not find user ";" 
