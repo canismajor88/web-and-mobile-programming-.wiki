@@ -2,10 +2,10 @@
 Email:cvgq6b@mail.umkc.edu
 
 Wiki link for ICP:https://github.com/canismajor88/web-and-mobile-programming-/wiki/ICP-5
-
+Video link for ICP:https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=b7c1de33-f723-4cb6-987d-adae0129378f
 # ICP 5
 
-Video link for ICP:https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=b7c1de33-f723-4cb6-987d-adae0129378f
+
 I was pretty stuck on task one of this ICP and started researching how to accomplish it. In the research process, I ran across a series of articles on Developer Mozilla. The articles were a tutorial on creating a to-do list app in Angular from scratch. I followed the steps laid out in the set of articles and built my app, but as a result, most of the code I had gotten from the articles. The article's content had taught me a great deal about many concepts in Angular, such as: including one component within another, multiple types of decorators, the way how the code behind interacts with the template, *ngIf, *ngFor , deployment of apps, and many more concepts. I just wanted to confirm if it was ok that I did this.
 
 ## Images of Code:
