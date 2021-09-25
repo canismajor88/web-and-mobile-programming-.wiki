@@ -16,7 +16,7 @@ this code shows my list of item component and all the associated input elements 
 ### TS for task one app component:
 
 This is where all my event handling and overall logic takes place for my app component. I created a list of object type item and a filter for those items. I also created the logic to add and remove items in here.
-### Item interface
+### Item interface:
 
 Ts for item
 ### Html for item component:
@@ -26,4 +26,24 @@ This is the template for the item component. I use *ngif directive to handle the
 
 I have to code to allow for communication between components and the code for editing an item.
 
-## Output for task one
+## Output for task one:
+
+My Todo List
+
+# ICP Task Two Countdown timer list:
+This task taught me about event binding and subscribing to an event to continuously update the form. I also used another coding tutorial to help me with this one.
+
+### HTML for task two app component:
+
+This is where I set up the elements to be bound in the TS.
+
+### TS for task two app:
+
+I used subscribe to continuously update the time in the front end code, and converted the date to an accurate amount time for each unit.
+
+# References:
+To-Do List: https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/Angular_todo_list_beginning
+Count down timer:https://javascript.plainenglish.io/implement-a-countdown-timer-with-rxjs-in-angular-3852f21a4ea0
+
+ 
+
