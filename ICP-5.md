@@ -11,22 +11,41 @@ I was pretty stuck on task one of this ICP and started researching how to accomp
 
 ### HTML for task one app component:
 
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP5/TaskOne/HTMLTaskOneItemComp.PNG?raw=true)
+
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP5/TaskOne/HtmlOneAppCompoent.PNG?raw=true)
+
 this code shows my list of item component and all the associated input elements in the html. I used directives such as *ngif and *ngfor to manipulate the elements on the page. I also used property binding and event binding to pass data between the template and the type script. 
 
 ### TS for task one app component:
 
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP5/TaskOne/TSForAppComp.PNG?raw=true)
+
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP5/TaskOne/TsTwoForAppComp.PNG?raw=true)
+
+
 This is where all my event handling and overall logic takes place for my app component. I created a list of object type item and a filter for those items. I also created the logic to add and remove items in here.
 ### Item interface:
+
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP5/TaskOne/Item.PNG?raw=true)
 
 Ts for item
 ### Html for item component:
 
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP5/TaskOne/HTMLTaskOneItemComp.PNG?raw=true)
+
+
+
 This is the template for the item component. I use *ngif directive to handle the log for different actions that be run on an item. The component correctly adjusts its self to the actions the user takes such as editing completing. 
 ### TS for item component:
+
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP5/TaskOne/ItemCompTs.PNG?raw=true)
 
 I have to code to allow for communication between components and the code for editing an item.
 
 ## Output for task one:
+
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP5/TaskOne/TodoList.PNG?raw=true)
 
 My Todo List
 
@@ -35,11 +54,21 @@ This task taught me about event binding and subscribing to an event to continuou
 
 ### HTML for task two app component:
 
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP5/TaskTwo/HTMLTaskTwo.PNG?raw=true)
+
 This is where I set up the elements to be bound in the TS.
 
 ### TS for task two app:
 
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP5/TaskTwo/TStaskTwoPartOne.PNG?raw=true)
+
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP5/TaskTwo/TSTaskTwoPartTwo.PNG?raw=true)
+
 I used subscribe to continuously update the time in the front end code, and converted the date to an accurate amount time for each unit.
+
+### Output for task two:
+
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP5/TaskTwo/Capture.PNG?raw=true)
 
 # References:
 To-Do List: https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/Angular_todo_list_beginning
