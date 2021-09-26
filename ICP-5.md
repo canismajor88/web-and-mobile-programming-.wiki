@@ -1,7 +1,7 @@
 # Important Links and information:
 Email:cvgq6b@mail.umkc.edu
 
-Wiki link for ICP:https://github.com/canismajor88/web-and-mobile-programming-/wiki/ICP-5
+Git hub link for ICP:https://github.com/UMKC-APL-WebMobileProgramming/ICP5-canismajor88
 
 Video link for ICP:https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=b7c1de33-f723-4cb6-987d-adae0129378f
 
