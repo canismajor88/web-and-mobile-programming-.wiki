@@ -2,7 +2,7 @@
 
 Email:cvgq6b@mail.umkc.edu
 
-Git hub link for ICP:
+Git hub link for ICP:https://github.com/UMKC-APL-WebMobileProgramming/ICP6-canismajor88
 
 Video link for ICP:
 
