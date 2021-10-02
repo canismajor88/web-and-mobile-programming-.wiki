@@ -90,5 +90,7 @@ This is the shape of the objects I am getting from the json I'm receiving from t
 
 ![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP6/Documention/Output/RecipeFound.PNG?raw=true)
 
-
+# Refrences:
+article: techiediaries.com/angular/angular-8-7-tutorial-example-rest-api-httpclient-get-ngfor/
+Video Series: https://www.youtube.com/watch?v=zayeU5AOsHI
 
