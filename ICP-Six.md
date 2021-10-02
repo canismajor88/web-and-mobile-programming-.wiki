@@ -4,7 +4,7 @@ Email:cvgq6b@mail.umkc.edu
 
 Git hub link for ICP:https://github.com/UMKC-APL-WebMobileProgramming/ICP6-canismajor88
 
-Video link for ICP:
+Video link for ICP:https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=791319d3-4861-4f30-aae6-adb500265bb1
 
 # ICP SIX
 
