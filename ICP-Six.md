@@ -92,5 +92,6 @@ This is the shape of the objects I am getting from the json I'm receiving from t
 
 # Refrences:
 article: techiediaries.com/angular/angular-8-7-tutorial-example-rest-api-httpclient-get-ngfor/
+
 Video Series: https://www.youtube.com/watch?v=zayeU5AOsHI
 
