@@ -67,3 +67,28 @@ I called the APIs here and passed them my API keys and query params the returned
 ![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP6/Documention/Interfaces/Venues.PNG?raw=true)
 
 This is the shape of the objects I am getting from the json I'm receiving from the APIs. I learned doing this is a lot easier than indexing into the json.
+
+## Output
+
+### Home
+
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP6/Documention/Output/Home.PNG?raw=true)
+
+### Resturant 
+
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP6/Documention/Output/Rest.PNG?raw=true)
+
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP6/Documention/Output/RestSearch.PNG?raw=true)
+
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP6/Documention/Output/ReastFound.PNG?raw=true)
+
+### Recipe
+
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP6/Documention/Output/Recipe.PNG?raw=true)
+
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP6/Documention/Output/RecipeSearch.PNG?raw=true)
+
+![](https://github.com/canismajor88/web-and-mobile-programming-/blob/main/ICP6/Documention/Output/RecipeFound.PNG?raw=true)
+
+
+
